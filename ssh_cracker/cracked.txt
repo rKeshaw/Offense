@@ -1,0 +1,5 @@
+bandit.labs.overthewire.org|bandit4|2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+bandit.labs.overthewire.org|bandit0|bandit0
+bandit.labs.overthewire.org|bandit3|MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+bandit.labs.overthewire.org|bandit5|4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+bandit.labs.overthewire.org|bandit10|FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey

@@ -1,0 +1,31 @@
+{
+  "targets": [
+    {
+      "target": "bandit.labs.overthewire.org:2220",
+      "timestamp": "2026-01-09T10:59:05.510603+00:00Z",
+      "banner": "SSH-2.0-OpenSSH_9.6p1",
+      "credentials": [
+        {
+          "username": "bandit0",
+          "password": "bandit0",
+          "timestamp": "2026-01-09T11:03:09.897497+00:00Z"
+        },
+        {
+          "username": "bandit15",
+          "password": "8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo",
+          "timestamp": "2026-01-09T11:03:11.197145+00:00Z"
+        },
+        {
+          "username": "bandit20",
+          "password": "0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO",
+          "timestamp": "2026-01-09T11:03:11.324868+00:00Z"
+        },
+        {
+          "username": "bandit10",
+          "password": "FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey",
+          "timestamp": "2026-01-09T11:03:12.936490+00:00Z"
+        }
+      ]
+    }
+  ]
+}

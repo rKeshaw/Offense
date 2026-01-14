@@ -1,0 +1,2 @@
+ftp.dlp-test.com:21|(empty)|(empty)|2026-01-09 20:16:38
+ftp.dlptest.com:21|dlpuser|rNrKYTX9g7z3RgJRmxWuGHbeu|2026-01-10 04:52:29
